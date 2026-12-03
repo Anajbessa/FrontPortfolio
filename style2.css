@@ -452,7 +452,7 @@ table img{
 
     /* LISTAGENS */
 
-    main:not(.main-menu) {
+    main {
         margin: 35px 0;
         padding: 12px;
         gap: 15px;
