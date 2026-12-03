@@ -1,33 +1,73 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Gerenciador de Portfólios - Login</title>
     <link rel="stylesheet" href="style2.css">
-   
+     <script src="https://kit.fontawesome.com/7f3ade3e1e.js" crossorigin="anonymous"></script>
+
 </head>
-<table width="100%" border="1" style="text-align: center;">
-        <thead>
-            <th>Nome</th>
-            <th>Periodo</th>
-            <th>Professor</th>
-        </thead>
-        <tbody>
-            <tr>
-                <td>Ana Júlia Bessa Pegoraro</td>
-                <td>Integral</td>
-                <td>Bruna e Mario</td>
-            </tr>
-            <tr>
-                <td>Julia Silva</td>
-                <td>Manhã</td>
-                <td>Lucas</td>
-            </tr>
-            <tr>
-                <td>Bento Souza</td>
-                <td>Tarde</td>
-                <td>Marcio</td>
-            </tr>
-        </tbody>
-    </table>
+
+<body>
+    <header>
+        
+        <h1>Sistema Escolar</h1>
+        <nav>
+            <ul>
+                <li><a href="Menu.html"><i class="fa-solid fa-house"></i> Menu</a></li>
+                <li><a href="listagemprojeto.html"><i class="fa-solid fa-user"></i> Listagem Projetos</a></li>
+                <li><a href="listagemaluno.html"><i class="fa-solid fa-list"></i> Listagem Aluno</a></li>
+                <li><a href="cadastroturma.html"><i class="fa-solid fa-users"></i> Cadastro Turma</a></li>
+                <li><a href="cadastroaluno.html"><i class="fa-solid fa-user-plus"></i> Cadastro Aluno</a></li>
+                <li><a href="cadastroprojeto.html"><i class="fa-solid fa-file-circle-plus"></i> Cadastro Projeto</a></li>
+                <li><a href="listagemturma.html"><i class="fa-solid fa-list"></i> Listagem De Turma</a></li>
+            </ul>
+        </nav>
+        <div class="div-header">
+            <button>
+                <a href="index.html">
+                    <i class="fa-solid fa-arrow-right-from-bracket"></i> Sair
+                </a>
+            </button>
+            <p>Ana Julia Bessa Pegoraro</p>
+        </div>
+        
+    </header>
+    <main>
+            <section>
+                <h2 class="h2-table">Lista de Turma</h2>
+                <div class="inputgroup">
+                    <label for="busca"></label>
+                    <div class="input-item">
+                        <input id="busca" type="text" placeholder="Buscar Turma...">
+                    </div>
+                </div>
+            </section>
+            <table width="100%" border="1" style="text-align: center;">
+                <thead>
+                    <th>Nome</th>
+                    <th>Periodo</th>
+                    <th>Professor</th>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1DTM</td>
+                        <td>Integral</td>
+                        <td>Bruna e Mario</td>
+                    </tr>
+                    <tr>
+                        <td>1DTM</td>
+                        <td>Manhã</td>
+                        <td>Lucas</td>
+                    </tr>
+                    <tr>
+                        <td>2DTM</td>
+                        <td>Integral</td>
+                        <td>Marcio</td>
+                    </tr>
+                </tbody>
+            </table>
+        </main>
+</body>

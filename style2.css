@@ -5,7 +5,6 @@
 /*MENU */
 body {
     background-color: #012823;
-    min-height: 100vh;
     font-family: Georgia, serif;
 }
 
@@ -13,28 +12,82 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 15px 40px;
+    width: 100%;
+    min-height: 100px;
+    padding: 15px 35px;
     background-color: #43837b;
-    height: 100px;
-    border-bottom: 1px solid #ffffffff;
-}
-
-header img {
-    height: 70px;
+    border-bottom: 1px solid white;
 }
 
 header h1 {
-    color: #012823;
     font-size: 28px;
-    margin: 0 auto;
-    justify-content: center;
+    color: #012823;
+    width: 160px;
+    flex-shrink: 0;
+}
+
+
+
+.div-header {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    font-size: 18px;
+    margin-left: 25px;
+}
+
+.div-header p {
+    max-width: 155px;
+}
+
+header button {
+    border: none;
+    background: transparent;
+    font-size: 17px;
+    padding: 0;
+}
+
+ul {
+    display: flex;
+    align-items: center;
+   justify-content: center;
+    list-style: none;
+    gap: 15px;
+    margin: 0 20px;
+    margin-left: 5px;
+}
+
+li {
+    text-align: center;
+}
+
+a i {
+    display: block;
+    margin-bottom: 5px;
+}
+
+a {
+    text-decoration: none;
+    color: #012823;
+    font-size: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+a:hover {
+    color: #eff5df;
 }
 
 .div-header {
     display: flex;
     align-items: center;
-    gap: 20px;
-    font-size: 17px;
+    gap: 35px;
+    font-size: 18px;
+}
+
+.div-header p {
+    max-width: 185px;
 }
 
 header button {
@@ -43,24 +96,20 @@ header button {
     font-size: 17px;
 }
 
-header button a,
-.div-header p {
+header button a {
     color: #012823;
-    text-decoration: none;
 }
 
-.img-usuario {
-    border-radius: 50%;
-    height: 50px;
-    width: 50px;
-    object-fit: cover;
-}
 
 main {
-    min-height: calc(100vh - 100px);
     display: flex;
     align-items: center;
     justify-content: center;
+    gap: 25px;
+    padding: 20px;
+    margin: 70px;
+    flex-wrap: wrap;
+    margin-top: 200px;
 }
 
 .menu-container {
@@ -99,11 +148,6 @@ main {
 .menu-item:hover i {
     color: #ffffffff;
 }
-
-
-
-
-
 form{
     width: 420px;
     box-shadow: 0 10px 60px 10px #d5d6c4;
@@ -111,6 +155,349 @@ form{
     padding: 50px;
     border-radius: 20px;
 }
-h1{
-    
+
+
+/* Listagens */
+table{
+    background-color: #43837b;
+    color: white;
+}
+.input-item{
+    width: fit-content;
+    border: 2px solid #698f91;
+    padding: 8px;
+    border-radius: 12px;
+}
+
+input, select{
+    width: 350px;
+    border: none;
+    outline: none;
+    padding: 3px;
+    border-radius: 3px;
+    background-color: rgb(255, 253, 240);
+    color: #4c6b6c ;
+}
+
+/* Menu */
+
+
+
+
+.td-icon{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+td{
+    border-radius: 12px;
+    padding: 10px;
+    background-color: #eff5df94;
+}
+
+th{
+    border-radius: 12px;
+    padding: 10px;
+    background-color: #eff5dfee;
+}
+
+table{
+    color: #4c6b6c;
+    width: 80vw;
+    box-shadow: 0 10px 60px 10px #92b4ae;
+    border-radius: 12px;
+}
+
+.h2-table{
+    font-size: 30px;
+    font-weight: bold;
+    color: #ffffff;
+     border: 2px solid #698f91;
+    padding: 8px;
+    border-radius: 12px;
+}
+section{
+   display: flex;
+   justify-content: space-between;
+   width: 80vw;
+}
+table img{
+    width: 110px;
+    border-radius: 5px;
+}
+
+/* ==========================================
+   TABLET - ATÉ 900PX
+========================================== */
+
+@media screen and (max-width: 900px) {
+
+    /* CABEÇALHO */
+
+    header {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+        gap: 20px;
+        height: auto;
+    }
+
+    header h1 {
+        width: 100%;
+        text-align: center;
+        font-size: 28px;
+    }
+
+    header nav {
+        width: 100%;
+    }
+
+    ul {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        justify-content: center;
+        gap: 20px 10px;
+        padding: 0;
+        margin: 0;
+    }
+
+    li {
+        text-align: center;
+    }
+
+    a {
+        font-size: 14px;
+    }
+
+    .div-header {
+        justify-content: center;
+        align-items: center;
+        gap: 25px;
+        margin: 0;
+        font-size: 15px;
+    }
+
+    /* MENU PRINCIPAL */
+
+    .main-menu {
+        width: 100%;
+        margin: 60px 0;
+        padding: 20px;
+    }
+
+    .menu-container {
+        width: 90%;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px 25px;
+    }
+
+    .menu-item {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        font-size: 25px;
+        gap: 12px;
+    }
+
+    .menu-item i {
+        font-size: 30px;
+    }
+
+    /* LISTAGENS */
+
+    main:not(.main-menu) {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        margin: 60px 0;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    section {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        gap: 15px;
+    }
+
+    .h2-table {
+        font-size: 27px;
+        width: fit-content;
+    }
+
+    .input-item {
+        width: 100%;
+    }
+
+    input, select {
+        width: 100%;
+    }
+
+    table {
+        display: block;
+        width: 100%;
+        min-width: 0;
+        box-shadow: none;
+    }
+
+    thead {
+        display: none;
+    }
+
+    tbody {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        gap: 20px;
+    }
+
+    tr {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        padding: 10px;
+        gap: 8px;
+        background-color: #43837b;
+        border: 2px solid #698f91;
+        border-radius: 12px;
+    }
+
+    td {
+        display: block;
+        width: 100%;
+        min-width: 0;
+        padding: 12px;
+        text-align: center;
+        overflow-wrap: anywhere;
+    }
+
+    table img {
+        width: 100%;
+        max-width: 180px;
+    }
+}
+
+
+/* ==========================================
+   CELULAR - ATÉ 600PX
+========================================== */
+
+@media screen and (max-width: 600px) {
+
+    /* CABEÇALHO */
+
+    header {
+        padding: 15px 10px;
+        gap: 15px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    ul {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px 5px;
+    }
+
+    a {
+        font-size: 13px;
+    }
+
+    a i {
+        font-size: 18px;
+        margin-bottom: 5px;
+    }
+
+    .div-header {
+        gap: 20px;
+        font-size: 13px;
+    }
+
+    .div-header p {
+        max-width: 130px;
+        text-align: center;
+    }
+
+    /* MENU PRINCIPAL */
+
+    .main-menu {
+        margin: 35px 0;
+        padding: 15px;
+    }
+
+    .menu-container {
+        width: 100%;
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .menu-item {
+        width: 100%;
+        min-height: 100px;
+        padding: 15px;
+        font-size: 23px;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .menu-item i {
+        font-size: 28px;
+    }
+
+    /* LISTAGENS */
+
+    main:not(.main-menu) {
+        margin: 35px 0;
+        padding: 12px;
+        gap: 15px;
+    }
+
+    section {
+        width: 100%;
+        gap: 15px;
+    }
+
+    .h2-table {
+        font-size: 24px;
+        padding: 8px;
+    }
+
+    .input-item {
+        width: 100%;
+        padding: 8px;
+    }
+
+    input, select {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    table {
+        width: 100%;
+        min-width: 0;
+    }
+
+    tbody {
+        gap: 15px;
+    }
+
+    tr {
+        padding: 8px;
+        gap: 7px;
+    }
+
+    td {
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    table img {
+        max-width: 150px;
+    }
 }

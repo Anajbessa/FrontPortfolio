@@ -1,0 +1,340 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: #012823;
+    color: #012823;
+}
+
+.topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    min-height: 100px;
+    padding: 15px 35px;
+    background-color: #43837b;
+    border-bottom: 1px solid white;
+}
+
+.topo h1 {
+    font-size: 28px;
+    color: #012823;
+    width: 160px;
+}
+
+
+
+.topo ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    list-style: none;
+    gap: 15px;
+    margin: 0 20px;
+}
+
+.topo li {
+    text-align: center;
+}
+
+.topo a {
+    text-decoration: none;
+    color: #012823;
+    font-size: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.topo a i {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.topo a:hover {
+    color: #eff5df;
+}
+
+.div-header {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    font-size: 18px;
+}
+
+.div-header p {
+    max-width: 185px;
+}
+
+/* CONTEÚDO */
+
+main h2, h3{
+    border: 2px solid #698f91;
+    padding: 8px;
+    border-radius: 12px;
+}
+
+.conteudo {
+    width: 80%;
+    margin: 70px auto;
+}
+
+.titulo {
+    color: #eff5df;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+/* FORMULÁRIO */
+
+.formulario {
+    background-color: #43837b;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 40px;
+    box-shadow: 0 10px 60px 10px #92b4ae;
+}
+
+.formulario h3,
+.listagem h3 {
+    color: #eff5df;
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 22px;
+}
+
+.input-item{
+
+    border: 2px solid #698f91;
+    padding: 8px;
+    border-radius: 12px;
+}
+
+.campo label {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #012823;
+}
+
+.campo input,
+.campo select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #a7c6b8;
+    border-radius: 8px;
+    font-size: 15px;
+    background-color: #eff5df;
+    color: #4c6b6c;
+    outline: none;
+}
+
+.campo input:focus,
+.campo select:focus {
+    border: 2px solid #012823;
+}
+
+/* BOTÃO */
+
+.botao {
+    margin-top: 10px;
+    width: 220px;
+    padding: 15px;
+    background-color: #eff5df;
+    color: #4c6b6c;
+    border: 1px solid #012823;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: #a7c6b8;
+    transform: scale(1.03);
+}
+
+/* LISTAGEM */
+
+.listagem {
+    background-color: #43837b;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 60px 10px #92b4ae;
+}
+
+table {
+    width: 100%;
+    border-spacing: 2px;
+    border: 1px solid #012823;
+    border-radius: 12px;
+}
+
+th {
+    background-color: #eff5df;
+    color: #4c6b6c;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+td {
+    background-color: #a7c6b8;
+    color: #4c6b6c;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+/* CONTEÚDO COM MARGENS NAS LATERAIS */
+.conteudo-aluno {
+    width: 80%;
+    margin: 70px auto;
+}
+
+/* FORMULÁRIO EM DUAS COLUNAS */
+.conteudo-aluno .formulario-projeto {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px 25px;
+}
+
+/* TÍTULO OCUPA A LINHA INTEIRA */
+.conteudo-aluno .formulario-projeto h3 {
+    grid-column: 1 / 3;
+}
+
+/* CAMPOS */
+.conteudo-aluno .formulario-projeto .campo {
+    margin-bottom: 5px;
+}
+
+/* BOTÃO */
+.conteudo-aluno .formulario-projeto .botao {
+    grid-column: 1 / 3;
+    width: 220px;
+    margin-top: 10px;
+}
+/* ==========================================
+   TABLET - ATÉ 900PX
+========================================== */
+
+@media screen and (max-width: 900px) {
+
+    /* CABEÇALHO */
+
+    .topo {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: auto;
+        padding: 15px 10px;
+        gap: 20px;
+    }
+
+    .topo h1 {
+        width: 100%;
+        text-align: center;
+        font-size: 28px;
+    }
+
+    .topo nav {
+        width: 100%;
+    }
+
+    .topo ul {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        gap: 20px 10px;
+        margin: 0;
+        padding: 0;
+    }
+
+    .topo li {
+        text-align: center;
+    }
+
+    .topo a {
+        font-size: 14px;
+        text-align: center;
+    }
+
+    .topo a i {
+        font-size: 18px;
+        margin-bottom: 5px;
+    }
+
+    .div-header {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 25px;
+        width: 100%;
+        margin: 0;
+        font-size: 14px;
+    }
+
+    .div-header p {
+        max-width: 140px;
+        text-align: center;
+    }
+
+}
+
+
+/* ==========================================
+   CELULAR - ATÉ 600PX
+========================================== */
+
+@media screen and (max-width: 600px) {
+
+    .topo {
+        padding: 15px 8px;
+        gap: 18px;
+    }
+
+    .topo h1 {
+        font-size: 25px;
+    }
+
+    .topo ul {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px 5px;
+    }
+
+    .topo a {
+        font-size: 13px;
+    }
+
+    .topo a i {
+        font-size: 17px;
+        margin-bottom: 5px;
+    }
+
+    .div-header {
+        gap: 20px;
+        font-size: 13px;
+    }
+
+    .div-header p {
+        max-width: 120px;
+        text-align: center;
+    }
+
+}

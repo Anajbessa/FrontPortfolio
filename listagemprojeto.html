@@ -1,51 +1,92 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Gerenciador de Portfólios - Login</title>
     <link rel="stylesheet" href="style2.css">
-   
+    <script src="https://kit.fontawesome.com/7f3ade3e1e.js" crossorigin="anonymous"></script>
+
 </head>
-<table width="100%" border="1" style="text-align: center;">
-        <thead>
-            <th>Nome</th>
-            <th>Titulo</th>
-            <th>Link do projetos</th>
-            <th>Atuação</th>
-            <th>Tecnologias</th>
-            <th>Habilidades</th>
-            <th>Ferramentas</th>
-        </thead>
-        <tbody>
-            <tr>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td></td>
-            </tr>
-            <tr>
-                  <td></td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td></td>
 
-            </tr>
-            <tr>
-               <td></td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td></td>
+<body>
+   <header>
+        
+        <h1>Sistema Escolar</h1>
+        <nav>
+            <ul>
+                <li><a href="Menu.html"><i class="fa-solid fa-house"></i> Menu</a></li>
+                <li><a href="listagemprojeto.html"><i class="fa-solid fa-user"></i> Listagem Projetos</a></li>
+                <li><a href="listagemaluno.html"><i class="fa-solid fa-list"></i> Listagem Aluno</a></li>
+                <li><a href="cadastroturma.html"><i class="fa-solid fa-users"></i> Cadastro Turma</a></li>
+                <li><a href="cadastroaluno.html"><i class="fa-solid fa-user-plus"></i> Cadastro Aluno</a></li>
+                <li><a href="cadastroprojeto.html"><i class="fa-solid fa-file-circle-plus"></i> Cadastro Projeto</a></li>
+                <li><a href="listagemturma.html"><i class="fa-solid fa-list"></i> Listagem De Turma</a></li>
+            </ul>
+        </nav>
+        <div class="div-header">
+            <button>
+                <a href="index.html">
+                    <i class="fa-solid fa-arrow-right-from-bracket"></i> Sair
+                </a>
+            </button>
+            <p>Ana Julia Bessa Pegoraro</p>
+        </div>
+        
+    </header>
+        <main>
+            <section>
+                <h2 class="h2-table">Lista de Projeto</h2>
+                <div class="inputgroup">
+                    <label for="busca"></label>
+                    <div class="input-item">
+                        <input id="busca" type="text" placeholder="Buscar Projeto...">
+                    </div>
+                </div>
+            </section>
+            <table width="100%" border="1" style="text-align: center;">
+                <thead>
+                    <th>Nome</th>
+                    <th>Titulo</th>
+                    <th>Descrição</th>
+                    <th>Tecnologias</th>
+                    <th>Link Acesso</th>
+                    <th>Img/Videos</th>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Ana Júlia Bessa Pegoraro</td>
+                        <td>Portfolio</td>
+                        <td>Portfolio contendo informações, experiências, habilidades e projetos do aluno.</td>
+                        <td> HTML & CSS</td>
+                       <td><a href="portifolio.html">Abrir Portfolio</a></td>
+                       <td><img src="Captura de tela 2026-11-26 161820.png" alt=""></td>
+                       
+                    </tr>
+                    <tr>
+                        <td>Julia Silva</td>
+                        <td>Portfolio</td>
+                        <td>Portfolio contendo informações, experiências, habilidades e projetos do aluno.</td>
+                        <td>HTML & CSS</td>
+                        <td><a href="portfolio">Abrir Portfolio</a></td>
+                       <td><img src="menina portifolio.png" alt=""></td>
+                     
 
-            </tr>
-        </tbody>
-    </table>
+                    </tr>
+                    <tr>
+                        <td>Bento Souza</td>
+                        <td>Portfolio</td>
+                        <td>Portfolio contendo informações, experiências, habilidades e projetos do aluno.</td>
+                        <td>HTML & CSS</td>
+                       <td><a href="portfolio">Abrir Portfolio</a></td>
+                       <td><img src="meninoportifolio.png" alt=""></td>
+                  
+
+                    </tr>
+                </tbody>
+            </table>
+        </main>
+</body>
+
+</html>

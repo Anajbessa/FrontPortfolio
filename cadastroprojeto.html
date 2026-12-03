@@ -1,38 +1,95 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gerenciador de Portfólios - Login</title>
-    <link rel="stylesheet" href="style2.css">
-   
+    <title>Cadastro de Turmas</title>
+    <link rel="stylesheet" href="cadastrosstyle.css">
+    <script src="https://kit.fontawesome.com/7f3ade3e1e.js" crossorigin="anonymous"></script>
+
 </head>
-<main>
 
-        <h1>CADASTRO PROJETO</h1>
-        <form>
-            <div class="inputGroup"> <label for="name">Título do Projeto:</label>
-                <div class="input-item"><i class="fa-solid fa-user"></i>
-                    <input id="name" type="text">
-                </div>
-            </div>
-            <div class="inputGroup"><label for="phone">Descrição do Projeto : </label>
-                <div class="input-item"><i class="fa-solid fa-phone"></i> <input id="phone" type="text" />
-                </div>
-            </div>
-            <div class="inputGroup"> <label for="email">Link:</label>
-                <div class="input-item"><i class="fa-regular fa-envelope"></i>
-                    <input id="email" type="text">
-                </div>
-            </div>
-            <div class="inputGroup"> <label for="cpf">Imagens e vídeos:</label>
-                <div class="input-item"><i class="fa-solid fa-folder"></i>
-                    <input id="cpf" type="text">
-                </div>
-            </div>
+<body>
+    <header class="topo">
 
+        <h1>Sistema Escolar</h1>
 
-            <button class="btn-cadastrocliente"><a href="listagem_projeto.html">CADASTRE</a></button>
-        </form>
+        <nav>
+            <ul>
+                  <li><a href="Menu.html"><i class="fa-solid fa-house"></i> Menu</a></li>
+                <li><a href="listagemprojeto.html"><i class="fa-solid fa-user"></i> Listagem Projetos</a></li>
+                <li><a href="listagemaluno.html"><i class="fa-solid fa-list"></i> Listagem Aluno</a></li>
+                <li><a href="cadastroturma.html"><i class="fa-solid fa-users"></i> Cadastro Turma</a></li>
+                <li><a href="cadastroaluno.html"><i class="fa-solid fa-user-plus"></i> Cadastro Aluno</a></li>
+                <li><a href="cadastroprojeto.html"><i class="fa-solid fa-file-circle-plus"></i> Cadastro Projeto</a></li>
+                <li><a href="listagemturma.html"><i class="fa-solid fa-list"></i> Listagem De Turma</a></li>
+            </ul>
+        </nav>
+
+        <div class="div-header">
+            <a href="index.html"><i class="fa-solid fa-right-from-bracket"></i> Sair</a>
+            <p>Ana Julia Bessa Pegoraro</p>
+        </div>
+
+    </header>
+
+    <!-- CONTEÚDO -->
+    <main class="conteudo">
+
+        <h2 class="titulo">Cadastro de Projeto</h2>
+
+        <section class="formulario">
+
+            <h3>Projetos</h3>
+
+            <form>
+
+                <div class="campo">
+                    <label for="titulo">Titulo</label>
+                    <input type="text" id="nomeTurma"
+                        placeholder="Escreva o titulo" required>
+                </div>
+
+                <div class="campo">
+                    <label for="descricao">Descrição</label>
+                    <input type="text" id="alunoTurma"
+                        placeholder="Escreva uma Descrição" required>
+                </div>
+                 <div class="campo">
+                    <label for="tecnologiasUtilizadas">Tecnologias utilizadas</label>
+                    <input type="text" id="alunoTurma"
+                        placeholder="Escreva as tecnologias utilizadas" required>
+                </div>
+                <div class="campo">
+                    <label for="linkAcesso">Link de Acesso</label>
+                    <input type="text" id="alunoTurma"
+                        placeholder="Coloque seu link" required>
+                </div>
+                 <div class="campo">
+                    <label for="imgVideo">Img/Video</label>
+                    <input type="text" id="alunoTurma"
+                        placeholder="Coloque imagem ou Video" required>
+                </div>
+
+                <div class="campo">
+                    <label for="periodo">Aluno</label>
+                    <select id="periodo" required>
+                        <option value="" selected>Selecione um aluno...</option>
+                            <option value="aluno1">Ana Julia Bessa Pegoraro</option>
+                            <option value="aluno2">Julia Silva</option>
+                            <option value="aluno3">Bento Souza</option>
+                    </select>
+                </div>
+                <button type="submit" class="botao">
+                    Cadastrar Projeto
+                </button>
+
+            </form>
+
+        </section>
 
     </main>
+
+</body>
+</html>
